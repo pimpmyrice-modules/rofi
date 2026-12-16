@@ -1,15 +1,5 @@
-configuration {
-  modi: "drun,run,ssh";
-  font: "{{font.normal.family}} {{font.normal.style}} {{font.normal.size-4}}";
-  show-icons: true;
-}
-
-window {
-  width: {{350+padding.x*2}}px;
-  height: {{450+padding.y*2}}px;
-}
-
 * {
+  font: "{{font.normal.family}} {{font.normal.style}} {{font.normal.size}}";
   view-fg: {{panel.fg}};
   view-bg: {{panel.bg}};
   primary-fg: {{primary.fg}};
@@ -49,9 +39,10 @@ window {
   selected-urgent-background: @destructive-bg;
 
   spacing: 2;
-  sidebar-mode: false;
 }
 #window {
+  width: {{350+padding.x*2}}px;
+  height: {{450+padding.y*2}}px;
   background-color: @view-bg;
   border: {{border.width}};
   border-radius: {{border.radius}};
